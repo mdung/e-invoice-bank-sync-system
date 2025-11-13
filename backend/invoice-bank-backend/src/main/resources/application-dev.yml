@@ -1,0 +1,13 @@
+# Development profile configuration
+spring:
+  jpa:
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+logging:
+  level:
+    com.company.einvoice: DEBUG
+    org.springframework.security: DEBUG
+
